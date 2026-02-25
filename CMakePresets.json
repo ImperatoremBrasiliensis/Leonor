@@ -1,0 +1,20 @@
+{
+    "version": 8,
+    "configurePresets": [
+        {
+            "name": "Debug",
+            "displayName": "Debug preset.",
+            "description": "With Ninja generator destinated for debug.",
+            "generator": "Ninja",
+            "binaryDir": "${sourceDir}/build/${presetName}",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/install/${presetName}",
+                "CMAKE_C_COMPILER": "/usr/bin/clang-19",
+                "CMAKE_CXX_COMPILER": "/usr/bin/clang++-19",
+                "CMAKE_C_FLAGS_DEBUG": "-Wall -Wextra -Werror -g -march=native -O3",
+                "CMAKE_CXX_FLAGS_DEBUG": "-Wall -Wextra -Werror -g -march=native -O3"
+            }
+        }
+    ]
+}
